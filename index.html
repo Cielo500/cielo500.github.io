@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tienes una invitación · Cole Perú</title>
+<meta name="description" content="Te invitaron al grupo de Telegram de Cole Perú. Entra gratis.">
+<meta name="theme-color" content="#2b1055">
+<style>
+:root{--glass:rgba(255,255,255,.14);--glass2:rgba(255,255,255,.22);--txt:#fff;--soft:rgba(255,255,255,.72);--tg:#2aa3e3;--lime:#c6ff4a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;color:var(--txt);min-height:100vh;
+background:#2b1055;background:linear-gradient(160deg,#2b1055 0%,#5b1e8a 38%,#c2368f 72%,#ff8a5b 100%);background-attachment:fixed;overflow-x:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0;pointer-events:none}
+.b1{width:260px;height:260px;background:#3fd2ff;top:-60px;left:-80px;animation:fl 9s ease-in-out infinite}
+.b2{width:220px;height:220px;background:#ffd23f;bottom:40px;right:-70px;animation:fl 11s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translate(30px,40px)}}
+.screen{position:relative;z-index:1;max-width:400px;margin:0 auto;padding:28px 16px 40px}
+.status{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--soft);padding:0 6px}
+.clock{text-align:center;margin:26px 0 4px}
+.clock .day{font-size:16px;font-weight:600;color:var(--soft);text-transform:capitalize}
+.clock .time{font-size:78px;font-weight:200;letter-spacing:-2px;line-height:1}
+.lock{text-align:center;font-size:13px;color:var(--soft);margin-bottom:22px}
+.notif{background:var(--glass);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:14px;margin-bottom:10px;animation:drop .6s cubic-bezier(.2,1.4,.4,1) both}
+.notif:nth-of-type(2){animation-delay:.15s}.notif:nth-of-type(3){animation-delay:.3s}
+@keyframes drop{from{opacity:0;transform:translateY(-24px) scale(.96)}}
+.nh{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--soft);font-weight:600;margin-bottom:8px}
+.ic{width:22px;height:22px;border-radius:6px;background:var(--tg);display:flex;align-items:center;justify-content:center}
+.ic svg{width:13px;height:13px}
+.nh .t{margin-left:auto;font-weight:500}
+.notif h1{font-size:20px;line-height:1.2;font-weight:800;margin-bottom:4px}
+.notif p{font-size:14.5px;line-height:1.45;color:#f3eaff}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chip{font-size:12px;font-weight:700;background:rgba(0,0,0,.22);padding:6px 10px;border-radius:999px}
+/* slider */
+.slide{position:relative;margin-top:14px;height:62px;border-radius:999px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2);overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:none}
+.slide .label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-left:40px;font-weight:800;font-size:16px;letter-spacing:.02em;
+background:linear-gradient(90deg,rgba(255,255,255,.35) 0%,#fff 50%,rgba(255,255,255,.35) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 2.2s linear infinite}
+@keyframes shine{from{background-position:200% 0}to{background-position:-200% 0}}
+.knob{position:absolute;top:5px;left:5px;width:52px;height:52px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.3);cursor:grab;transition:left .25s}
+.knob svg{width:24px;height:24px;color:#2b1055}
+.knob.drag{transition:none}
+.tap{display:block;text-align:center;margin-top:10px;font-size:13px;font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:3px}
+/* tiktok */
+.warn{display:none;background:var(--lime);color:#1b0a33;border-radius:22px;padding:14px 16px;margin-bottom:12px;font-size:14.5px;line-height:1.45;font-weight:600}
+.warn.on{display:block}
+.warn b.big{display:block;font-size:16px;font-weight:900;margin-bottom:2px}
+.k{display:inline-block;background:#1b0a33;color:#fff;border-radius:6px;padding:0 6px;font-weight:900}
+.mini-steps{list-style:none;margin-top:6px}
+.mini-steps li{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
+.mini-steps li:first-child{border-top:0}
+.mini-steps .n{width:24px;height:24px;border-radius:50%;border:1.5px solid #fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0}
+/* sin app */
+.sheet{margin-top:18px;background:rgba(255,255,255,.95);color:#22113d;border-radius:26px;padding:8px 16px 18px;box-shadow:0 20px 50px rgba(30,0,60,.35)}
+.grab{width:40px;height:5px;border-radius:9px;background:#d8cfe6;margin:4px auto 12px}
+.sheet h2{font-size:18px;font-weight:900}
+.sheet .sub{font-size:13.5px;color:#6b5a85;margin:2px 0 12px}
+.tabs{display:flex;background:#efe9f6;border-radius:12px;padding:4px;margin-bottom:12px}
+.tabs button{flex:1;border:0;background:transparent;font:inherit;font-size:14px;font-weight:800;color:#6b5a85;padding:9px;border-radius:9px;cursor:pointer}
+.tabs button.act{background:#fff;color:#22113d;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.pane{display:none}.pane.act{display:block}
+.row{display:flex;gap:12px;align-items:flex-start;padding:7px 0;font-size:14.5px;line-height:1.4}
+.row i{font-style:normal;flex-shrink:0;width:28px;height:28px;border-radius:9px;background:#f1e8ff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.get{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;text-decoration:none;background:#22113d;color:#fff;font-weight:800;font-size:15px;padding:14px;border-radius:14px}
+.get svg{width:20px;height:20px}
+.copy{display:block;width:100%;margin-top:14px;background:transparent;border:1.5px dashed rgba(255,255,255,.55);color:#fff;font:inherit;font-weight:700;font-size:14px;padding:12px;border-radius:16px;cursor:pointer}
+.foot{text-align:center;margin-top:18px;font-size:12px;color:var(--soft)}
+.home{width:130px;height:5px;border-radius:9px;background:rgba(255,255,255,.6);margin:14px auto 0}
+.toast{position:fixed;top:14px;left:50%;transform:translate(-50%,-90px);background:#111;color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;transition:transform .3s;z-index:5}
+.toast.on{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+<main class="screen">
+  <div class="status"><span id="op">Cole Perú</span><span>●●●● 5G 🔋</span></div>
+  <div class="clock"><div class="day" id="day">hoy</div><div class="time" id="time">--:--</div></div>
+  <div class="lock">🔓 Tienes 1 invitación pendiente</div>
+
+  <div class="warn" id="warn"><b class="big">⚠️ Estás viendo esto dentro de <span id="appn">TikTok</span></b>Toca <span class="k">···</span> arriba a la derecha → <b>Abrir en el navegador</b>. Desde ahí sí se abre Telegram.</div>
+
+  <section class="notif">
+    <div class="nh"><span class="ic"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.6 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.4 1.7 12c-1-.3-1-1 .2-1.5L20.6 3.3c.9-.3 1.6.2 1.3 1.3z"/></svg></span>TELEGRAM<span class="t">ahora</span></div>
+    <h1>Te invitaron al grupo de Cole Perú 🎉</h1>
+    <p>Tu acceso ya está listo. Desliza el botón para entrar y empezar.</p>
+    <div class="chips"><span class="chip">✔ Gratis</span><span class="chip">⚡ 10 segundos</span><span class="chip">📱 Telegram</span></div>
+    <div class="slide" id="slide">
+      <div class="label">desliza para unirte</div>
+      <div class="knob" id="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></div>
+    </div>
+    <a class="tap" id="direct" href="https://t.me/Coleperu_bot" target="_blank" rel="noopener">o toca aquí para entrar</a>
+  </section>
+
+  <section class="notif">
+    <div class="nh"><span class="ic" style="background:#111"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></span>¿VIENES DE TIKTOK?<span class="t">1 min</span></div>
+    <ul class="mini-steps">
+      <li><span class="n">1</span><span>Toca los <b>···</b> de arriba a la derecha.</span></li>
+      <li><span class="n">2</span><span>Elige <b>Abrir en el navegador</b>.</span></li>
+      <li><span class="n">3</span><span>Desliza el botón verde y en Telegram toca <b>Iniciar</b>.</span></li>
+    </ul>
+  </section>
+
+  <section class="sheet">
+    <div class="grab"></div>
+    <h2>¿No tienes Telegram?</h2>
+    <p class="sub">Es gratis. Elige tu celular:</p>
+    <div class="tabs"><button type="button" data-t="and" class="act">🤖 Android</button><button type="button" data-t="ios">🍎 iPhone</button></div>
+    <div class="pane act" id="and">
+      <div class="row"><i>⬇️</i><span>Descarga Telegram desde <b>Play Store</b>.</span></div>
+      <div class="row"><i>📞</i><span>Ábrelo, pon tu número y el código que llega por SMS.</span></div>
+      <div class="row"><i>↩️</i><span>Vuelve aquí y desliza para unirte.</span></div>
+      <a class="get" href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1zM16.8 15.4 13.4 12l3.4-3.4 3.9 2.2c1.1.6 1.1 1.7 0 2.4z"/></svg>Bajar en Play Store</a>
+    </div>
+    <div class="pane" id="ios">
+      <div class="row"><i>⬇️</i><span>Descarga Telegram desde <b>App Store</b>.</span></div>
+      <div class="row"><i>📞</i><span>Ábrelo, pon tu número y el código que llega por SMS.</span></div>
+      <div class="row"><i>↩️</i><span>Vuelve aquí y desliza para unirte.</span></div>
+      <a class="get" href="https://apps.apple.com/app/telegram-messenger/id686449807" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>Bajar en App Store</a>
+    </div>
+  </section>
+
+  <button class="copy" id="copy" type="button">🔗 Copiar link de invitación</button>
+  <p class="foot">Grupo oficial Cole Perú · Telegram</p>
+  <div class="home"></div>
+</main>
+<div class="toast" id="toast">✅ Link copiado</div>
+<script>
+(function(){
+  var LINK="https://t.me/Coleperu_bot", ua=navigator.userAgent||"";
+  // reloj
+  function tick(){var d=new Date();document.getElementById("time").textContent=d.toLocaleTimeString("es-PE",{hour:"2-digit",minute:"2-digit",hour12:false});
+    document.getElementById("day").textContent=d.toLocaleDateString("es-PE",{weekday:"long",day:"numeric",month:"long"});}
+  tick();setInterval(tick,15000);
+  // apps internas
+  var m=[[/musical_ly|BytedanceWebview|TikTok|trill/i,"TikTok"],[/Instagram/i,"Instagram"],[/FBAN|FBAV|FB_IAB/i,"Facebook"]];
+  for(var i=0;i<m.length;i++){if(m[i][0].test(ua)){document.getElementById("appn").textContent=m[i][1];document.getElementById("warn").classList.add("on");break;}}
+  // pestañas
+  var tabs=document.querySelectorAll(".tabs button");
+  function pick(id){tabs.forEach(function(b){b.classList.toggle("act",b.dataset.t===id)});document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("act",p.id===id)});}
+  tabs.forEach(function(b){b.addEventListener("click",function(){pick(b.dataset.t)})});
+  if(/iphone|ipad|ipod/i.test(ua))pick("ios");
+  // deslizar
+  var s=document.getElementById("slide"),k=document.getElementById("knob"),start=null,x=0;
+  function max(){return s.clientWidth-k.offsetWidth-10}
+  function go(){window.location.href=LINK}
+  function down(e){start=(e.touches?e.touches[0].clientX:e.clientX)-x;k.classList.add("drag")}
+  function move(e){if(start===null)return;var cx=e.touches?e.touches[0].clientX:e.clientX;x=Math.max(0,Math.min(max(),cx-start));k.style.left=(5+x)+"px";if(e.cancelable)e.preventDefault()}
+  function up(){if(start===null)return;start=null;k.classList.remove("drag");if(x>max()*0.75){k.style.left=(5+max())+"px";setTimeout(go,180)}else{x=0;k.style.left="5px"}}
+  k.addEventListener("mousedown",down);k.addEventListener("touchstart",down,{passive:true});
+  window.addEventListener("mousemove",move);window.addEventListener("touchmove",move,{passive:false});
+  window.addEventListener("mouseup",up);window.addEventListener("touchend",up);
+  k.addEventListener("click",function(){if(x===0)go()});
+  // copiar
+  var t=document.getElementById("toast");
+  document.getElementById("copy").addEventListener("click",function(){
+    function ok(){t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1800)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(LINK).then(ok,fb)}else fb();
+    function fb(){var a=document.createElement("textarea");a.value=LINK;document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){t.textContent=LINK;ok()}document.body.removeChild(a)}
+  });
+})();
+</script>
+</body>
+</html>
